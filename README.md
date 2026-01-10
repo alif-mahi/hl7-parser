@@ -132,7 +132,7 @@ To handle the inconsistency in real-world HL7 implementations, the parser uses a
 Build and run the containerized parser:
 ```bash
 docker build -t hl7-parser .
-docker run --rm -v $(pwd)/data:/data hl7-parser /data/sample.hl7 --pretty
+docker run --rm -v $(pwd)/data:/data hl7-parser /data/sample.hl7 --pretty --verbose
 ```
 
 ## 📂 Project Structure
@@ -141,7 +141,7 @@ docker run --rm -v $(pwd)/data:/data hl7-parser /data/sample.hl7 --pretty
 ├── src/
 │   ├── parser.py       # Core extraction engine
 │   ├── models.py       # Appointment/Patient data classes
-│   ├── utils.py        # HL7 formatting/normalization helpers
+│   ├── utils.py        # HL7 formatting/normalization
 │   └── exceptions.py   # Structured error hierarchy
 ├── tests/              # Full pytest suite
 ├── data/               # Example SIU messages
