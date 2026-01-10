@@ -44,6 +44,7 @@ python hl7_parser.py data/sample.hl7 --strict --validate --include-metadata
 ```
 
 **Key CLI Options:**
+- `--help`, `-h`: Manual page for this parser program.
 - `--output`, `-o`: Write JSON results to a file.
 - `--pretty`: Format JSON output for readability.
 - `--strict`: Terminate immediately on any parsing or validation error.
